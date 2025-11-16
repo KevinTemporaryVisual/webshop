@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Trade+Winds&display=swap');
+
+html, body {
+    width: 100%;
+    min-height: 100vh; 
+    background-color: #24252A;
+    background-image: linear-gradient(180deg,rgba(36, 37, 42, 1) 0%, rgba(26, 26, 31, 1) 96%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+li, a, button {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+
+header {
+position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: top; /* <-- This is the line */
+  padding: 20px 10%;
+  color: white;
+}
+
+.nav_links {
+    list-style: none;
+}
+
+.nav_links li {
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav_links li a {
+    transition: all 0.3s ease 0s;
+}
+
+.nav_links li a:hover {
+    color: #0088a9;
+}
+
+button {
+    padding: 7px 20px;
+    background-color: rgb(252, 252, 252);
+    font-weight: 500;
+    color: rgb(56, 54, 62);
+    border: none;
+    border-radius: 75px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+button:hover {
+    background-color: rgba(0,136,169,0.8);
+}
+
+.cart-page-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    color: #edf0f1;
+}
+
+.cart-page-container h1 {
+    font-size: 2.5rem;
+    font-family: "Montserrat", sans-serif;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #0088a9;
+    padding-bottom: 10px;
+}
+
+#cart-items-container h3 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: #a3a3a3;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    background: rgba(33, 33, 38, 1);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    font-family: "Montserrat", sans-serif;
+}
+
+.cart-item-img {
+    width: 120px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+.cart-item-details {
+    flex-grow: 1; /* Nimmt den verfügbaren Platz ein */
+}
+
+.cart-item-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f4f4f4;
+    margin: 0;
+}
+
+.cart-item-price {
+    font-size: 0.9rem;
+    color: #a3a3a3;
+    margin-top: 5px;
+}
+
+.remove-btn {
+    background: #a90329;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.remove-btn:hover {
+    background: #960326;
+}
+
+.buy-btn {
+    background: #07aa5b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.buy-btn:hover {
+    background: #078d4c;
+}
+
+/* Zähler-Styling für den Header-Button */
+#cart-count {
+    background-color: #0088a9;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+    vertical-align: top;
+    position: relative;
+    margin-left: 5px;
+    margin-top: 200px;
+}

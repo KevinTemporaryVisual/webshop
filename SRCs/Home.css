@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Trade+Winds&display=swap');
+
+
+html, body {
+    width: 100%;
+    min-height: 100vh; 
+    background-color: #24252A;
+    background-image: linear-gradient(180deg,rgba(36, 37, 42, 1) 0%, rgba(26, 26, 31, 1) 96%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+li, a, button {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+
+/* header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+} */
+
+header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: top; /* <-- This is the line */
+  padding: 20px 10%;
+  height: 500px;
+  color: white;
+
+  background:
+    linear-gradient(to bottom,
+    rgba(36,37,42,0.95) 0%,
+    rgba(36,37,42,0.2) 20%,
+    rgba(36,37,42,0.2) 60%,
+    rgba(30, 30, 35, 1) 100%), 
+    url("IMGs/GTA6_Artwork.jpg") center/cover no-repeat;
+}
+
+
+.nav_links {
+    list-style: none;
+}
+
+.nav_links li {
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav_links li a {
+    transition: all 0.3s ease 0s;
+}
+
+.nav_links li a:hover {
+    color: #0088a9;
+}
+
+button {
+    padding: 7px 20px;
+    background-color: rgb(252, 252, 252);
+    font-weight: 500;
+    color: rgb(56, 54, 62);
+    border: none;
+    border-radius: 75px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+button:hover {
+    background-color: rgba(0,136,169,0.8);
+}
+
+.container {
+  position: relative;
+  padding-top: 0px;
+  width: 100%;
+  max-height: 500px;
+  overflow: hidden;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container::before,
+.container::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 100px;
+  pointer-events: none;
+}
+
+.container::before {
+  top: 0;
+  background: linear-gradient(to bottom, #24252A, transparent);
+}
+
+.container::after {
+  bottom: 0;
+  background: linear-gradient(to top, #24252A, transparent);
+}
+
+#cart-count {
+    background-color: #0088a9;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 7px; /* Leicht angepasstes Padding */
+    font-size: 12px;
+    font-weight: bold;
+    vertical-align: top; /* Richtet die Ziffer schön neben dem Text aus */
+    margin-left: 5px;
+    /* 'position: relative' und 'margin-top: 200px' entfernt - das war fehlerhaft */
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+
+.game-card {
+    width: 360px;
+    background: rgba(33, 33, 38, 1);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    transition: transform .3s, box-shadow .3s;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.game-badge {
+    position: absolute;
+    top: 20px; /* Adjusted from 10px to match reference */
+    right: -10px; /* Adjusted for the angled look */
+    background: linear-gradient(to right, rgba(169,3,41,1) 0%, rgba(196,72,72,1) 44%, rgba(170,34,56,1) 100%);
+    color: #fff;
+    padding: 5px 25px; /* Wider padding for the angled look */
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    /* No border-radius here to achieve the angled effect */
+    box-shadow: 0 3px 10px rgba(0,0,0,.2);
+    z-index: 10;
+    transform: rotate(45deg); /* Angle the badge */
+    transform-origin: 100% 0%; /* Rotate from the top-right corner */
+    width: 150px; /* Ensure width is sufficient after rotation */
+    text-align: center;
+}
+
+.game-cover {
+    height: 250px; /* Adjusted height for game covers */
+    overflow: hidden;
+    /* No tilt class needed, we'll keep it simple for direct image */
+}
+
+.game-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease-in-out;
+}
+
+.game-card:hover .game-cover img {
+    transform: scale(1.05);
+}
+
+.game-details {
+    padding: 20px;
+}
+
+.game-category {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #71717A;
+    margin-bottom: 5px;
+}
+
+.game-title {
+    font-size: 20px; /* Slightly larger title for impact */
+    font-weight: 700;
+    color: #f4f4f4;
+    margin: 0 0 10px;
+    letter-spacing: -.5px;
+}
+
+.game-description {
+    font-size: 13px;
+    color: #52525B;
+    line-height: 1.4;
+    margin-bottom: 15px; /* Increased margin for better spacing */
+}
+
+.game-features {
+    display: flex;
+    flex-wrap: wrap; /* Allow features to wrap to next line */
+    gap: 6px;
+    margin-bottom: 20px; /* Increased margin for better spacing */
+}
+
+.game-feat {
+    font-size: 10px;
+    background: #F4F4F5;
+    color: #71717A;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.game-buy-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px; /* Increased margin for better spacing */
+}
+
+.game-price {
+    display: flex;
+    flex-direction: column;
+}
+
+.game-old-price {
+    font-size: 13px;
+    text-decoration: line-through;
+    color: #A1A1AA;
+    margin-bottom: 2px;
+}
+
+.game-current-price {
+    font-size: 22px; /* Slightly larger for emphasis */
+    font-weight: 700;
+    color: #fdfdff;
+}
+
+.game-btn {
+    background: linear-gradient(45deg,#18181B,#27272A);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px; /* Slightly larger button */
+    font-size: 14px; /* Slightly larger font */
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Increased gap */
+    transition: background .3s, transform .3s, box-shadow .3s;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+    position: relative; /* For the hover effect */
+    overflow: hidden; /* For the hover effect */
+}
+
+.game-btn:hover {
+    background: linear-gradient(45deg,#27272A,#3F3F46);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.game-btn:before {
+    content:'';
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.1),transparent);
+    transition:.5s;
+    z-index: 1; /* Ensure it's above the button text */
+}
+
+.game-btn:hover:before {
+    left:100%;
+}
+
+.game-btn span, .game-btn .game-icon {
+    position: relative; /* Ensure text and icon are above the pseudo-element */
+    z-index: 2;
+}
+
+.game-icon {
+    transition: transform .3s;
+}
+
+.game-btn:hover .game-icon {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+.game-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #F4F4F5;
+    padding-top: 15px; /* Increased padding */
+}
+
+.game-rating {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.game-review-count {
+    margin-left: 6px;
+    font-size: 11px;
+    color: #71717A;
+}
+
+.game-stock {
+    font-size: 11px;
+    font-weight: 600;
+    color: #a3a3a3;
+}
+
+.game-card-container {
+    display: flex; /* Der wichtigste Befehl: richtet Elemente nebeneinander aus */
+    flex-wrap: wrap; /* Erlaube Karten, in die nächste Zeile zu springen, wenn kein Platz ist */
+    justify-content: center; /* Zentriert die Karten horizontal */
+    gap: 30px; /* Fügt einen schönen Abstand zwischen den Karten hinzu */
+    padding: 40px 10%; /* Fügt etwas Abstand zum Rand der Seite hinzu */
+}
+
+@media (max-width: 400px) {
+    .game-card {
+        width: 90%;
+    }
+    .game-title {
+        font-size: 18px;
+    }
+    .game-cover {
+        height: 200px;
+    }
+    .game-buy-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .game-price {
+        margin-bottom: 5px;
+    }
+    .game-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

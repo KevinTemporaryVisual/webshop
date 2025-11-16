@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Trade+Winds&display=swap');
+
+html, body {
+    width: 100%;
+    min-height: 100vh; 
+    background-color: #24252A;
+    background-image: linear-gradient(180deg,rgba(36, 37, 42, 1) 0%, rgba(26, 26, 31, 1) 96%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+li, a, button {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+
+header {
+position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: top; /* <-- This is the line */
+  padding: 20px 10%;
+  color: white;
+}
+
+.nav_links {
+    list-style: none;
+}
+
+.nav_links li {
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav_links li a {
+    transition: all 0.3s ease 0s;
+}
+
+.nav_links li a:hover {
+    color: #0088a9;
+}
+
+button {
+    padding: 7px 20px;
+    background-color: rgb(252, 252, 252);
+    font-weight: 500;
+    color: rgb(56, 54, 62);
+    border: none;
+    border-radius: 75px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+button:hover {
+    background-color: rgba(0,136,169,0.8);
+}
+
+#cart-count {
+    background-color: #0088a9;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+    vertical-align: top;
+    position: relative;
+    margin-left: 5px;
+    margin-top: 200px;
+}

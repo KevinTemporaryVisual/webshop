@@ -1,0 +1,8 @@
+// Navigation-Bar \\
+https://www.google.com/search?client=firefox-b-d&sca_esv=0ba2932d10fe8916&udm=7&sxsrf=AE3TifNyYPi_wOZSV2lkvASUI0sMCPZhHQ:1757332716087&q=navigation+bar+tutorial+html&sa=X&ved=2ahUKEwjJp63CjsmPAxWk4AIHHeklMC4Q8ccDKAJ6BAgdEAQ&biw=1707&bih=905&dpr=1.5#fpstate=ive&vld=cid:999eef10,vid:PwWHL3RyQgk,st:0
+
+
+
+// Slide-Show for Pictures \\
+https://www.google.com/search?client=firefox-b-d&sca_esv=0ba2932d10fe8916&sxsrf=AE3TifM3e_XEfP35LbzLbpyA279uwMDZHA:1757332768503&udm=7&fbs=AIIjpHw2KGh6wpocn18KLjPMw8n52Nkba7jjr4cvz_KV1oSK1_sd6VQLPh-PW_h3jnphSj2r_VtIw8gxo-5IuW6p_m1Rk6S99YWFWe8YMewyDTOIqBgER5B9m-QrFjflMrSLbcTylDSHYCVUEnZ3sIV55ui1trGmKNOhk_i9YpD6hPpQDAEdXDwqEc7oUoRfuXu6r5FVxmFB&q=how+to+make+automatic+sliding+pictures+in+html+website&sa=X&ved=2ahUKEwjOz6zbjsmPAxWc8QIHHbYUGeQQtKgLegQIFhAB&biw=1707&bih=905&dpr=1.5#fpstate=ive&vld=cid:c1e2947e,vid:Fbc3lfe3T7s,st:0
+https://www.google.com/search?client=firefox-b-d&sca_esv=0ba2932d10fe8916&sxsrf=AE3TifM3e_XEfP35LbzLbpyA279uwMDZHA:1757332768503&udm=7&fbs=AIIjpHw2KGh6wpocn18KLjPMw8n52Nkba7jjr4cvz_KV1oSK1_sd6VQLPh-PW_h3jnphSj2r_VtIw8gxo-5IuW6p_m1Rk6S99YWFWe8YMewyDTOIqBgER5B9m-QrFjflMrSLbcTylDSHYCVUEnZ3sIV55ui1trGmKNOhk_i9YpD6hPpQDAEdXDwqEc7oUoRfuXu6r5FVxmFB&q=how+to+make+automatic+sliding+pictures+in+html+website&sa=X&ved=2ahUKEwjOz6zbjsmPAxWc8QIHHbYUGeQQtKgLegQIFhAB&biw=1707&bih=905&dpr=1.5#fpstate=ive&vld=cid:c26b0dd1,vid:4K9eI6FhyI4,st:0
